@@ -1,2 +1,1 @@
-# FREE-SERVER-HOSTING
-it hase payed plans it is still in beta progress but im going to publish it 
+free mincraft client NEXUS Client next gen the one of the honorable clients for mincraft
